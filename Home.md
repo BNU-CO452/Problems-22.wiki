@@ -1,4 +1,4 @@
-# CO452 Java Code for Exercises
+# CO452 Java Code for Exercises/Games
 ## Java Exercises
 * Week 1: Basics
 * Week 2: Selection & Repetition
