@@ -6,7 +6,7 @@
 * OOPs
 * Workshop
 * [GF-Pyramid](https://github.com/BNU-CO452/Problems-22/wiki/GF-Pyramid)
-* [GF-Crab Game](https://github.com/BNU-CO452/Problems-22/wiki/GF-CrabGame)
+* [GF-Crab Game](https://github.com/BNU-CO452/Problems-22/wiki/GF-Crab-Game)
 * [GF-Breakout Game]()
 
 
